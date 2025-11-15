@@ -17,7 +17,7 @@ using the `math` module.
 Both tasks are included as separate `.py` files.
 
 ## Tools Used
-Python 3.14
+Python 3.14 
 PyCharm IDE
 
 ## Author
